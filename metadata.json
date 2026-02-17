@@ -1,0 +1,7 @@
+{
+  "name": "uber adicionando foto do veiculo",
+  "description": "Possiveis melhorias\nsincronizaçao de mapa ",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
